@@ -1,0 +1,6 @@
+{
+  "name": "ServiceHub",
+  "description": "Un asistente de citas inteligente y plataforma de reserva para vincular con profesionales de consultoría, legal y TI en alta calidad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
